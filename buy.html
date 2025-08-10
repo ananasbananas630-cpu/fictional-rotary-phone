@@ -1,0 +1,86 @@
+﻿<DOCTYPE! html>
+<html>
+ <head>
+  <title>Buy Now</title>
+  <link rel="stylesheet" href="buy.css">
+ </head>
+ <body>
+  <button class="back"><a href="handson6.html">Back</a></button>
+  <h1>Shop Now</h1>
+  <div class="product">
+    <h2>Cart</h2>
+    <div class="cartp">
+    <h3>Toblerone:</h3>
+    <select name="Toblerone" id="tob">
+     <option>Toblerone Minis 200g (25pcs)</option>
+     <option>Toblerone Milk Chocolate 100g</option>
+     <option>Toblerone Chocolate Big Bar 360g</option>
+    </select><br>
+    <p>Quantity:</p> <input type="number" min="0" max="10" id="quan"><br>
+    <h3>Ferrero Rocher:</h3>
+    <select name="Ferrero Rocher" id="fer">
+     <option>Ferrero Rocher 300g 24pcs</option>
+     <option>Ferrero Rocher 200g 16pcs</option>
+     <option>Ferrero Rocher 100g 8pcs</option>
+    </select><br>
+    <p>Quantity:</p> <input type="number" min="0" max="10" id="quan"><br>
+    <h3>Snickers:</h3>
+    <select name="Snickers" id="snick">
+     <option>Snickers Classic 51g</option>
+     <option>Snickers Chocolates Classic 306g 6pcs</option>
+     <option>Snickers Chocolate Funsize 240g 8pcs</option>
+    </select><br>
+    <p>Quantity:</p> <input type="number" min="0" max="10" id="quan"><br>
+  </div	>
+  </div>
+
+  <div class="shopperinfo">
+  <div class="bg">
+  <h2>Shopper Info</h2>
+   <h3>Buyer Information</h3>
+  <form action="h.html" method="post">
+   <p><strong>Contact Number:</strong></p> <input type="tel" placeholder="0123-456-7890" pattern="[0-9]{4}[0-9]{3}[0-9]{4}" required id="tel"><br>
+   <p><strong>Email:</strong></p> <input type="email" placeholder="gerardgsamson@gmail.com" id="mail" required><br>
+   <p><strong>Country:</strong></p> <input type="textbox" placeholder="Cebu City, Philippines" id="add" required><br>
+   <h3>Card Information</h3> <input type="tel" placeholder="1234 1234 1234 1234" pattern="[0-9]{4} [0-9]{4} [0-9]{4} [0-9]{4}" id="card" required>
+   <input type="radio" name="card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8-3J7GnFCqe1HIuw4HWgZYnWgK4KMTFyjOA&s" width="20px" height="auto">
+   <input type="radio" name="card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Visa_2021.svg/1200px-Visa_2021.svg.png" width="30px" height="auto">
+   <input type="radio" name="card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Mastercard_2019_logo.svg/800px-Mastercard_2019_logo.svg.png" width="20px" height="auto"><br>
+   <input type="tel" placeholder="MM/YY" pattern="[0-9]{2}/[0-9]{2}" required id="tels">
+   <input type="tel" placeholder="CVC" pattern="[0-9]{3}" required id="telss"><br>
+   <input type="submit" value="Buy Now" class="buy">
+   <input type="reset" value="Reset" class="buy">
+  </form>
+  </div>
+  </div>
+  <div class="pricelist">
+   <h1>Price List:</h1>
+   <ol>
+     <div class="toblerone">
+    <li id="head">Toblerone:</li>
+     <ul type="disc">
+      <li>Toblerone Minis 200g (25pcs): <span style="color:white;text-decoration:underline">₱473.90</span>
+      <li>Toblerone Milk Chocolate 100g: <span style="color:white;text-decoration:underline">₱372.00</span>
+      <li>Toblerone Chocolate Big Bar 360g: <span style="color:white;text-decoration:underline">₱1,096.90</span>
+     </ul>
+    </div>
+    <div class="ferrero">
+    <li id="head">Ferrero Rocher:</li>
+     <ul type="disc">
+      <li>Ferrero Rocher 300g 24pcs: <span style="color:white;text-decoration:underline">₱1,000.00</span>
+      <li>Ferrero Rocher 200g 16pcs: <span style="color:white;text-decoration:underline">₱800.00</span>
+      <li>Ferrero Rocher 100g 8pcs: <span style="color:white;text-decoration:underline">₱700.00</span>
+     </ul>
+    </div>
+    <div class="snicke">
+    <li id="head">Snickers</li>
+     <ul type="disc">
+      <li>Snickers Classic 51g:<span style="color:white;text-decoration:underline"> ₱47.50</span>
+      <li>Snickers Chocolates Classic 306g 6pcs:<span style="color:white;text-decoration:underline"> ₱274.50</span>
+      <li>Snickers Chocolate Funsize 240g 8pcs:<span style="color:white;text-decoration:underline"> ₱420.00</span>
+     </ul>
+    </div>
+   </ol>
+  </div>
+ </body>
+</html>
